@@ -1,4 +1,4 @@
-LastDurability mod by Jack_Pulya
+## LastDurability mod by Jack_Pulya
 
  What is the mod about?
 
