@@ -6,6 +6,14 @@ The mod features a smart protection system: in the Overworld, if your elytra bre
 
 This is the first version of the mod; there may be bugs!
 
+<img width="667" height="420" alt="sword_gg" src="https://github.com/user-attachments/assets/a833e40a-6cf1-4573-969d-c6e6a78cf8be" />
+
+<img width="667" height="420" alt="pickaxe" src="https://github.com/user-attachments/assets/9b2fa8f6-eea8-4707-a7b6-ec12b89ba09b" />
+
+<img width="667" height="420" alt="elytra" src="https://github.com/user-attachments/assets/5ee40f23-f9f6-4c7c-a6e2-b364e1558ea9" />
+
+<img width="667" height="420" alt="elytra_in_nether" src="https://github.com/user-attachments/assets/e884a250-45b6-48c3-bf85-e51a89a06a9c" />
+
 License
 
 Copyright (c) 2026 Jack_Pulya (Timur Maistrenko)
