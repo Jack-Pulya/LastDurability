@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "lastdurability",
+	"version": "${version}",
+	"name": "LastDurability",
+	"description": "Protects tools and elytra from breaking:\nit swaps a tool for a better spare, moves it to your inventory, or prevents further use; \nwhen elytra are worn out, it equips the best available chestplate and prevents fall damage using water, powdered snow, or a boat.",
+	"authors": [
+		"Jack_Pulya"
+	],
+	"contact": {
+		"homepage": "https://github.com/Jack-Pulya/LastDurability",
+		"sources": "https://github.com/Jack-Pulya/LastDurability",
+		"issues": "https://github.com/Jack-Pulya/LastDurability/issues"
+	},
+	"license": "ARR license",
+	"icon": "assets/lastdurability/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.lastdurability.LastDurability"
+		],
+		"client": [
+			"com.lastdurability.client.LastDurabilityClient"
+		],
+		"modmenu": [
+			"com.lastdurability.client.ModMenuIntegration"
+		]
+
+	},
+	"mixins": [
+		"lastdurability.mixins.json",
+		{
+			"config": "lastdurability.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
