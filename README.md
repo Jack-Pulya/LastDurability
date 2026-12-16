@@ -1,3 +1,4 @@
+https://img.shields.io/modrinth/dt/<6zxnC8ml> https://img.shields.io/modrinth/v/<6zxnC8ml> https://shields.io<6zxnC8ml> https://shields.io<6zxnC8ml>
 LastDurability mod by Jack_Pulya
 
  What is the mod about?
