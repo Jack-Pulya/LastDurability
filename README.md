@@ -4,6 +4,9 @@
 
 The mod features a smart protection system: in the Overworld, if your elytra break, it will automatically equip the best available chestplate and perform a "water drop" (water bucket clutch) or use powdered snow or a boat to save you; in the Nether, it will use powdered snow or a boat for the same purpose. Furthermore, it prevents your tools from breaking by swapping them out for the best alternative available in your inventory.
 
+CurseForge - https://www.curseforge.com/minecraft/mc-mods/lastdurability
+Modrinth - https://modrinth.com/mod/lastdurability
+
 This is the first version of the mod; there may be bugs!
 
 <img width="667" height="420" alt="sword_gg" src="https://github.com/user-attachments/assets/a833e40a-6cf1-4573-969d-c6e6a78cf8be" />
